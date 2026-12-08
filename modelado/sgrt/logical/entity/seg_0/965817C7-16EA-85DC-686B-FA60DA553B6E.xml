@@ -45,7 +45,7 @@
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Número teléfono" id="18EDE017-ED38-B42F-6FED-45936DE30AB6">
+<Attribute name="Número de teléfono" id="18EDE017-ED38-B42F-6FED-45936DE30AB6">
 <createdBy>cheng</createdBy>
 <createdTime>2026-12-07 19:40:31 UTC</createdTime>
 <ownerDesignName>sgrt</ownerDesignName>

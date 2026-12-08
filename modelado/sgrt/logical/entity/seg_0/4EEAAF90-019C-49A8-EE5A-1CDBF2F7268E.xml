@@ -15,7 +15,7 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="Viaje_id" id="1C63567F-6E2D-5AD1-2CEF-7D887CB07CDE">
+<Attribute name="Viaje id" id="1C63567F-6E2D-5AD1-2CEF-7D887CB07CDE">
 <createdBy>cheng</createdBy>
 <createdTime>2026-12-07 19:59:01 UTC</createdTime>
 <ownerDesignName>sgrt</ownerDesignName>

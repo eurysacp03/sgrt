@@ -15,7 +15,7 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="Parada_id" id="17442D16-2B4C-530A-E23D-38949812215F">
+<Attribute name="Parada id" id="17442D16-2B4C-530A-E23D-38949812215F">
 <createdBy>cheng</createdBy>
 <createdTime>2026-12-07 19:47:10 UTC</createdTime>
 <ownerDesignName>sgrt</ownerDesignName>

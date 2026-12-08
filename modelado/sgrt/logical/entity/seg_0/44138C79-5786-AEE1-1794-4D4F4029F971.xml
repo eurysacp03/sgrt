@@ -1,0 +1,73 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="44138C79-5786-AEE1-1794-4D4F4029F971" name="PLAN DE SUSCRIPCIÓN">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-08 21:19:14 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Plan id" id="6D6A072B-E7EC-5911-05C6-5F77C24523A5">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-08 21:42:09 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nombre" id="D27240D0-AC9B-4128-B496-85A70DD9ADF8">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-08 21:36:02 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Precio mensual" id="EE7BBA80-D5DD-4BEA-B00F-E164917B04A0">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-08 22:48:40 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Estado" id="1FC1C526-6A18-B1E7-6F12-1EDE92C9E428">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-08 21:37:07 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="58E5C7D6-B09F-BCFC-2738-A48D5F4689DB" name="PLAN DE SUSCRIPCION PK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-08 21:36:23 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>6D6A072B-E7EC-5911-05C6-5F77C24523A5</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

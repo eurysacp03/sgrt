@@ -15,7 +15,7 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="Ruta_id" id="41B0CB7A-3722-DB3F-D16E-734E206C1ACD">
+<Attribute name="Ruta id" id="41B0CB7A-3722-DB3F-D16E-734E206C1ACD">
 <createdBy>cheng</createdBy>
 <createdTime>2026-12-07 19:54:05 UTC</createdTime>
 <ownerDesignName>sgrt</ownerDesignName>

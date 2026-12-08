@@ -15,7 +15,7 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="Ruta_id" id="87BD5415-4441-E99D-23DF-D4E195572AD8">
+<Attribute name="Ruta id" id="87BD5415-4441-E99D-23DF-D4E195572AD8">
 <createdBy>cheng</createdBy>
 <createdTime>2026-12-07 20:33:42 UTC</createdTime>
 <generatorID>CEAA6E93-4859-99C0-E362-09D54D04291A</generatorID>
@@ -27,7 +27,7 @@
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Parada_id" id="C14D2C22-BF06-40A0-EA26-8D71A51F899B">
+<Attribute name="Parada id" id="C14D2C22-BF06-40A0-EA26-8D71A51F899B">
 <createdBy>cheng</createdBy>
 <createdTime>2026-12-07 20:34:35 UTC</createdTime>
 <generatorID>C5BDFF4E-103A-D677-8764-C45A36F7BB2C</generatorID>

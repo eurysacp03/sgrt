@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="R_PLANDESUSCRIPCION_SUSCRIPCION" directorySegmentName="seg_0" id="3E6868D9-F055-8FFC-0E85-CD44D25C428A">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-08 22:25:01 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<sourcePk>58E5C7D6-B09F-BCFC-2738-A48D5F4689DB</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>Tener</nameOnSource>
+<nameOnTarget>Pertenecer</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>44138C79-5786-AEE1-1794-4D4F4029F971</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>626E42D7-7660-271E-25A3-865ED57F67E1</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
