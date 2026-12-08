@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="sgrt" id="4E3486CE-F8A3-92DD-6768-38CAE34296A9" version="3.5">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 19:22:12 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>4E3486CE-F8A3-92DD-6768-38CAE34296A9</designId>
+</OSDM_Design>

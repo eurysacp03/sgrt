@@ -1,0 +1,140 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="4EEAAF90-019C-49A8-EE5A-1CDBF2F7268E" name="VIAJE">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 19:58:53 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Viaje_id" id="1C63567F-6E2D-5AD1-2CEF-7D887CB07CDE">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 19:59:01 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Jornada" id="82E26BE5-AC46-F7EC-6752-8F66027C10CC">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 20:12:28 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Cédula" id="9AFBB993-54AF-1DC8-45A1-C23005678649">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 22:25:34 UTC</createdTime>
+<generatorID>0E16A6DB-CA00-7896-17ED-052164A87E1C</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<referedAttribute>9A0967E1-4E2D-7252-4347-7CE005F40712</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Placa" id="71BDB65C-7B6A-8B4E-5184-26ABA91DB39C">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 22:53:12 UTC</createdTime>
+<generatorID>4830173A-C4A6-F9E1-59B2-27A4A2A7FAEF</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<referedAttribute>0914BDFB-2A92-6B72-F069-CBFBD35A1147</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Sentido" id="70335A5B-42C8-6A0D-7563-2882B57E0AF9">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 23:04:55 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Salida programada" id="DF1D2B89-75F9-182F-F9DE-5E2C825BAF09">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 23:05:07 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Salida real" id="491269D5-F274-CFBC-499B-5CF0D050CDC4">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 23:06:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Estado de viaje" id="1F1527C8-0954-25D1-431A-6FFF04BD1A3E">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 23:05:34 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Llegada programada" id="03BC1F12-D4D2-8043-EF94-71490792A2CE">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 23:07:16 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Llegada real" id="5C8A7D1C-1D8B-BE8B-97A4-2DEA07548F56">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 23:07:31 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="C3728AE1-F6A4-2BB5-D3FA-931110097209" name="Viaje PK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 19:59:18 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>1C63567F-6E2D-5AD1-2CEF-7D887CB07CDE</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

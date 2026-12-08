@@ -1,0 +1,126 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="08C7380C-C31F-4C77-E641-2EBF28927FBF" name="BUS">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 19:29:55 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Placa" id="0914BDFB-2A92-6B72-F069-CBFBD35A1147">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 19:32:55 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Certificado de cupo" id="20D71709-9F2B-111C-50BE-67AA76D3D872">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 19:45:22 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Fecha compra" id="C966E76C-D41A-882C-1DD0-169E97EDAE8B">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 19:36:12 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Kilometraje" id="1B4F47D8-BA12-9EF0-57DC-0159BC048446">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 19:37:03 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Marca" id="654C6E58-B316-6E65-DCC8-95B01B134DC8">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 19:37:14 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Modelo" id="856F53DC-A28F-64E4-92AD-11C987F59A55">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 19:37:42 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Capacidad" id="987BDF94-06F2-273F-3B37-87E9DF42A745">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 19:46:04 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Estado" id="0EA9D125-0156-562A-997D-00D52EF8952F">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 19:38:36 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Ruta_id" id="9902A0C2-0A89-7F0A-F83E-34278E1D4935">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 22:25:02 UTC</createdTime>
+<generatorID>A97D8F94-45B6-14F7-3228-AA52959DEAC2</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<referedAttribute>41B0CB7A-3722-DB3F-D16E-734E206C1ACD</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="1E590D47-D8E0-3D6E-84C0-14075B3466F3" name="BUS PK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 19:33:57 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>0914BDFB-2A92-6B72-F069-CBFBD35A1147</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

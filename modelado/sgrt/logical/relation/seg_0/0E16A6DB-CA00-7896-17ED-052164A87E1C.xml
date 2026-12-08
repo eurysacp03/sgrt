@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="R_CONDUCTOR_VIAJE" directorySegmentName="seg_0" id="0E16A6DB-CA00-7896-17ED-052164A87E1C">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 22:25:34 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<sourcePk>86DEFA9C-2FCB-372F-83C8-38F2AB877BFD</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>Realizar</nameOnSource>
+<nameOnTarget>Realizado por</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>965817C7-16EA-85DC-686B-FA60DA553B6E</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>4EEAAF90-019C-49A8-EE5A-1CDBF2F7268E</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

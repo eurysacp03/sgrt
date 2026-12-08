@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="R_PARADA_RUTAPARADA" directorySegmentName="seg_0" id="C5BDFF4E-103A-D677-8764-C45A36F7BB2C">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 20:34:35 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<sourcePk>226A5EEE-283C-6DC3-5519-123C9D0D13A1</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>Estar en</nameOnSource>
+<nameOnTarget>Tener</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>E184ECFD-831D-F51B-3D32-37DD869A34B7</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>8741B1D3-264F-42D4-09BC-BE0F7E1C8CA8</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<BusinessInfoDesign class="oracle.dbtools.crest.model.businessinfo.BusinessInfoDesign" name="Business Information" id="4DFC9A8B-5BDB-4552-48B3-0C3261E23770">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-07 19:22:12 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</BusinessInfoDesign>
