@@ -10,7 +10,7 @@
 <identifying>false</identifying>
 <nameOnSource>Realizar</nameOnSource>
 <nameOnTarget>Realizado</nameOnTarget>
-<optionalSource>false</optionalSource>
+<optionalSource>true</optionalSource>
 <optionalTarget>true</optionalTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>A3F0FB17-A67D-740E-A400-0A54848CE8FC</sourceEntity>

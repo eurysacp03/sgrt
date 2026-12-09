@@ -10,7 +10,7 @@
 <identifying>false</identifying>
 <nameOnSource>Tener</nameOnSource>
 <nameOnTarget>Corresponder</nameOnTarget>
-<optionalSource>false</optionalSource>
+<optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>4EEAAF90-019C-49A8-EE5A-1CDBF2F7268E</sourceEntity>

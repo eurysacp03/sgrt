@@ -7,11 +7,10 @@
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
 <sourcePk>C3728AE1-F6A4-2BB5-D3FA-931110097209</sourcePk>
-<targetPk>C0483950-9E91-4C19-4078-14445EB2819F</targetPk>
 <identifying>false</identifying>
 <nameOnSource>Requerir</nameOnSource>
 <nameOnTarget>Corresponde</nameOnTarget>
-<optionalSource>false</optionalSource>
+<optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>4EEAAF90-019C-49A8-EE5A-1CDBF2F7268E</sourceEntity>
