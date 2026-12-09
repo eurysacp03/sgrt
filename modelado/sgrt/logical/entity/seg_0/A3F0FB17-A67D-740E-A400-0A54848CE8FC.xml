@@ -15,7 +15,7 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="Cédula" id="50F61BFA-368B-8FB4-E739-DE220B9A6B3A">
+<Attribute name="Cédula de usuario" id="50F61BFA-368B-8FB4-E739-DE220B9A6B3A">
 <createdBy>cheng</createdBy>
 <createdTime>2026-12-08 21:20:41 UTC</createdTime>
 <ownerDesignName>sgrt</ownerDesignName>

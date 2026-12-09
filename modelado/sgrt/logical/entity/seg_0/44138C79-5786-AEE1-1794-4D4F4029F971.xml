@@ -15,7 +15,7 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="Plan id" id="6D6A072B-E7EC-5911-05C6-5F77C24523A5">
+<Attribute name="Plan de suscripción id" id="6D6A072B-E7EC-5911-05C6-5F77C24523A5">
 <createdBy>cheng</createdBy>
 <createdTime>2026-12-08 21:42:09 UTC</createdTime>
 <ownerDesignName>sgrt</ownerDesignName>

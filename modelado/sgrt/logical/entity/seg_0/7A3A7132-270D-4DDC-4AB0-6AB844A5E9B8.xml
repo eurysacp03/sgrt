@@ -1,0 +1,105 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="7A3A7132-270D-4DDC-4AB0-6AB844A5E9B8" name="LECTURA OPERATIVA">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-09 21:16:25 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Lectura operativa id" id="DFEEF0CD-93B9-1233-3435-202083CE7A39">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-09 21:16:42 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Cantidad de pasajeros" id="E9E5C01E-A265-349A-B182-FEE3934B4F40">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-09 21:18:01 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Fecha de la lectura" id="B28C6108-8684-27D4-297D-F7146AB5C302">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-09 22:25:17 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Longitud" id="53AD05FB-5CF5-55E0-203A-B2293F1A97F4">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-09 22:25:33 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Latitud" id="67473425-E0A2-2584-6341-B95CC7E1D30D">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-09 22:25:41 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Velocidad" id="077E445C-C606-60D1-4D35-C5EAA123A1AC">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-09 22:26:26 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Viaje id" id="25C82A55-E4C0-A0A2-FF6A-D324ED230C4E">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-09 22:29:23 UTC</createdTime>
+<generatorID>E63CAE0C-F3B5-15FA-C75D-82A4A586153D</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<referedAttribute>1C63567F-6E2D-5AD1-2CEF-7D887CB07CDE</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="E5EADD54-8294-2377-E359-ED581DC8018B" name="LECTURA OPERATIVA PK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-09 21:16:55 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>DFEEF0CD-93B9-1233-3435-202083CE7A39</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

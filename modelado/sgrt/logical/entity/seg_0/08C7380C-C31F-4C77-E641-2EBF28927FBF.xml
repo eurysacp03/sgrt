@@ -15,7 +15,7 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="Placa" id="0914BDFB-2A92-6B72-F069-CBFBD35A1147">
+<Attribute name="Placa del bus" id="0914BDFB-2A92-6B72-F069-CBFBD35A1147">
 <createdBy>cheng</createdBy>
 <createdTime>2026-12-07 19:32:55 UTC</createdTime>
 <ownerDesignName>sgrt</ownerDesignName>

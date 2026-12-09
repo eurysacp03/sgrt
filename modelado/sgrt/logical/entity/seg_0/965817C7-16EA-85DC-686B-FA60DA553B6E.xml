@@ -15,7 +15,7 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="Cédula" id="9A0967E1-4E2D-7252-4347-7CE005F40712">
+<Attribute name="Cédula del conductor" id="9A0967E1-4E2D-7252-4347-7CE005F40712">
 <createdBy>cheng</createdBy>
 <createdTime>2026-12-07 19:39:37 UTC</createdTime>
 <ownerDesignName>sgrt</ownerDesignName>

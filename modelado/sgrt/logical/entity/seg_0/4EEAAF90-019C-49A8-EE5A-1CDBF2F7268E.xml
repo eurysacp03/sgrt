@@ -35,7 +35,7 @@
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Cédula" id="9AFBB993-54AF-1DC8-45A1-C23005678649">
+<Attribute name="Cédula del conductor" id="9AFBB993-54AF-1DC8-45A1-C23005678649">
 <createdBy>cheng</createdBy>
 <createdTime>2026-12-07 22:25:34 UTC</createdTime>
 <generatorID>0E16A6DB-CA00-7896-17ED-052164A87E1C</generatorID>
@@ -47,7 +47,7 @@
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Placa" id="71BDB65C-7B6A-8B4E-5184-26ABA91DB39C">
+<Attribute name="Placa del bus" id="71BDB65C-7B6A-8B4E-5184-26ABA91DB39C">
 <createdBy>cheng</createdBy>
 <createdTime>2026-12-07 22:53:12 UTC</createdTime>
 <generatorID>4830173A-C4A6-F9E1-59B2-27A4A2A7FAEF</generatorID>

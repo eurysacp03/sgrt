@@ -1,0 +1,22 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="R_VIAJE_PAGODEPASAJE" directorySegmentName="seg_0" id="D00F99A3-CE4F-1F27-885E-D341E3C12418">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-09 22:12:20 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<sourcePk>C3728AE1-F6A4-2BB5-D3FA-931110097209</sourcePk>
+<targetPk>C0483950-9E91-4C19-4078-14445EB2819F</targetPk>
+<identifying>false</identifying>
+<nameOnSource>Requerir</nameOnSource>
+<nameOnTarget>Corresponde</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>4EEAAF90-019C-49A8-EE5A-1CDBF2F7268E</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>19F2ED80-F11C-F3A4-687C-E2DF04583A78</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

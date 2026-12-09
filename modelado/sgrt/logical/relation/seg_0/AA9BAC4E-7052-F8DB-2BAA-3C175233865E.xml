@@ -1,0 +1,22 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="R_PAGODESUSCRIPCION_SUSCRIPCIÓN" directorySegmentName="seg_0" id="AA9BAC4E-7052-F8DB-2BAA-3C175233865E">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-09 21:57:09 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<engineerTo>
+<item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
+</engineerTo>
+<sourcePk>E6ED3B9C-9B49-8021-7631-B8B1412F1B66</sourcePk>
+<targetPk>4A9BA488-0FE0-6BED-E990-A2C33582F304</targetPk>
+<identifying>false</identifying>
+<nameOnSource>Corresponder</nameOnSource>
+<nameOnTarget>Necesitar</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>*</sourceCardinality>
+<sourceEntity>AC5FA0C9-3DC5-1DA4-51C1-3BCF792271D0</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>626E42D7-7660-271E-25A3-865ED57F67E1</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
