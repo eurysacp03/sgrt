@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="CDE3306A-A313-0E61-F80C-CB3E6DF4CC2F" containerWithKeyObject="CDFDC7B4-4627-A1E6-09A9-14B1C0CEA09F" localFKIndex="ECED5E45-74C1-17E4-DF81-FF5385EEF3E9" name="MANTENIMIENTOS_BUSES_FK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>0C4CA9A3-9FD6-1251-E2E2-4974EEA87415</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<referredTableLongName>BUSES</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>C32924BB-FCE6-9739-6FCD-AFD5440A7D9C</referredTableID>
+<keyObject>A0B9BA0C-374E-E26F-134D-E4F580FE8BC4</keyObject>
+<referredKeyID>A0B9BA0C-374E-E26F-134D-E4F580FE8BC4</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Placa_del_bus</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

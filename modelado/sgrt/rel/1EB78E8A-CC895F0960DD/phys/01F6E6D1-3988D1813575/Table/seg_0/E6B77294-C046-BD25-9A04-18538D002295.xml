@@ -1,0 +1,63 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="USUARIOS" directorySegmentName="seg_0" id="E6B77294-C046-BD25-9A04-18538D002295">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="Correo" id="07BF9004-13C3-9FCC-6673-1CCE1F2DEFBD">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Estado" id="3E44D771-8A03-4A36-4618-840A05E6CA9E">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Apellido" id="416378BA-33BF-4543-535B-B72AE3B880A1">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Nombre" id="514E6DD0-2757-0FB1-B7F8-A35CB7BB9EC6">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Fecha_de_registro" id="7C6FC1F8-4352-D5D2-3D13-E2339FAE6F8C">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Numero_de_telefono" id="B29106FF-7883-0DF9-9708-51F31A8F4DC7">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Cedula_de_usuario" id="E372DEA7-3F97-295C-BF17-1A8BC5ADBE85">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="USUARIOS_PK" id="AD01BAD8-4E67-4E29-A72E-72166275146F">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.storage.oracle.TableCheckConstraintOracle">
+<TableCheckConstraint name="USUARIOS_Estado_CK" id="CBF3FF4B-047F-0E9F-7D1D-31A8C4F921E6">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:10:14 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</TableCheckConstraint>
+</tableCheckConstraints>
+</TableProxyOraclev20c>

@@ -1,0 +1,179 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C32924BB-FCE6-9739-6FCD-AFD5440A7D9C" name="BUSES">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>08C7380C-C31F-4C77-E641-2EBF28927FBF</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<ordsAlias>bus</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Placa_del_bus" id="78C5AD54-F9F4-B2A2-684C-584356F837AA">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>0914BDFB-2A92-6B72-F069-CBFBD35A1147</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_BUSES_Placa_del_bus</notNullConstraintName>
+</Column>
+<Column name="Certificado_de_cupo" id="162C141E-CB5F-4C4C-5686-CC294D5B1427">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>20D71709-9F2B-111C-50BE-67AA76D3D872</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_BUSES_Certificado_de_cupo</notNullConstraintName>
+</Column>
+<Column name="Fecha_compra" id="E3B9D409-40D9-AEF5-71CE-D6B4A4C4A852">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>C966E76C-D41A-882C-1DD0-169E97EDAE8B</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_BUSES_Fecha_compra</notNullConstraintName>
+</Column>
+<Column name="Kilometraje" id="650F1614-61E2-66C6-6CF1-CF123611DCC0">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>1B4F47D8-BA12-9EF0-57DC-0159BC048446</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<dataTypeScale>1</dataTypeScale>
+<ownDataTypeParameters>,9,1</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_BUSES_Kilometraje</notNullConstraintName>
+</Column>
+<Column name="Marca" id="DEA360C1-437D-7651-1736-9B9AD2170475">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>654C6E58-B316-6E65-DCC8-95B01B134DC8</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_BUSES_Marca</notNullConstraintName>
+</Column>
+<Column name="Modelo" id="C04C7F11-1723-AD60-A7F8-325351EC7E7E">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>856F53DC-A28F-64E4-92AD-11C987F59A55</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25 CHAR</dataTypeSize>
+<ownDataTypeParameters>25 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_BUSES_Modelo</notNullConstraintName>
+</Column>
+<Column name="Capacidad" id="1056A63E-4B65-1AE2-95A3-C5E9D2C4B4D3">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>987BDF94-06F2-273F-3B37-87E9DF42A745</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_BUSES_Capacidad</notNullConstraintName>
+</Column>
+<Column name="Estado" id="BE6175E1-B3FF-6E04-8EEF-DE56F5025E49">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>0EA9D125-0156-562A-997D-00D52EF8952F</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_BUSES_Estado</notNullConstraintName>
+</Column>
+<Column name="RUTAS_Ruta_id" id="4FC35521-0888-37F6-D001-5F3EF16595E1">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>84D66C3C-5832-1E91-13CE-802D0F13E42A</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_BUSES_RUTAS_Ruta_id</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="D14BF054-8AC4-836E-844F-FC46BBAD8602" referredColumn="F6B08F4F-2FD8-1788-33A8-B5279850308C"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A0B9BA0C-374E-E26F-134D-E4F580FE8BC4" name="BUSES_PK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>1E590D47-D8E0-3D6E-84C0-14075B3466F3</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="78C5AD54-F9F4-B2A2-684C-584356F837AA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="44A69223-AF41-8C45-36D5-08A19A4F0B65" name="BUSES_RUTAS_FK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>A97D8F94-45B6-14F7-3228-AA52959DEAC2</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4FC35521-0888-37F6-D001-5F3EF16595E1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="BUSES_Capacidad_CK" directorySegmentName="seg_0" id="27652BC3-CD3E-3608-F321-2E3B2ECDBC98">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 01:46:39 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Capacidad > 0]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="BUSES_Kilometraje_CK" directorySegmentName="seg_0" id="7EFE09B1-05DC-D57E-1B77-50C17E958DE4">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 01:48:06 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Kilometraje >= 0]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="BUSES_Estado_CK" directorySegmentName="seg_0" id="406996BD-5FD2-9154-1217-23E9234B678C">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:09:54 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Estado IN ('Operativo', 'Mantenimiento', 'Inactivo')]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

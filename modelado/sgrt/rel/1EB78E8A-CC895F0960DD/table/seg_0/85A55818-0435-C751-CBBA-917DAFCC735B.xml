@@ -1,0 +1,74 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="85A55818-0435-C751-CBBA-917DAFCC735B" name="RUTAS">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>7EB7A280-1749-DE98-AAC6-CD09CB2C895D</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<ordsAlias>ruta</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Ruta_id" id="F6B08F4F-2FD8-1788-33A8-B5279850308C">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>41B0CB7A-3722-DB3F-D16E-734E206C1ACD</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_RUTAS_Ruta_id</notNullConstraintName>
+</Column>
+<Column name="Nombre" id="E8052258-5BE9-ADA8-1C75-08C67EBE1B77">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>808F24E1-326E-CEB7-9DE9-090F8E5332CD</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25 CHAR</dataTypeSize>
+<ownDataTypeParameters>25 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_RUTAS_Nombre</notNullConstraintName>
+</Column>
+<Column name="Tiempo_aproximado_de_ruta_en_minutos" id="45306694-03A2-1668-326D-80DCD2AED5BB">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>0DC6E99D-8417-5AE8-A48E-ADCCD316C8A2</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_RUTAS_Tiempo_aproximado_de_ruta_en_minutos</notNullConstraintName>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3CF52FE1-718E-8B37-93B5-045E719D88F0" name="RUTAS_PK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>1B37EBC4-EE3C-B67D-7B17-BF98CDEC7CBC</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F6B08F4F-2FD8-1788-33A8-B5279850308C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="RUTAS_Duracion_CK" directorySegmentName="seg_0" id="C4E70033-121E-DA83-8C73-0F6936F38910">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 01:54:06 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Tiempo_aproximado_de_ruta_en_minutos > 0]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

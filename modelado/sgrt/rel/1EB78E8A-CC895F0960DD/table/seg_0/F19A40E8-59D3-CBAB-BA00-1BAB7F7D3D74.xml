@@ -1,0 +1,112 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F19A40E8-59D3-CBAB-BA00-1BAB7F7D3D74" name="CONDUCTORES">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>965817C7-16EA-85DC-686B-FA60DA553B6E</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<ordsAlias>conductor</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Cedula_del_conductor" id="109D178A-61CE-C125-D3A4-7834DBDBE4E3">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>9A0967E1-4E2D-7252-4347-7CE005F40712</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_CONDUCTORES_Cedula_del_conductor</notNullConstraintName>
+</Column>
+<Column name="Nombre" id="2251B8AA-E39A-60EB-34FF-5E311A491A36">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>B10FADEC-5838-B26E-0CFB-52D649F7F589</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25 CHAR</dataTypeSize>
+<ownDataTypeParameters>25 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_CONDUCTORES_Nombre</notNullConstraintName>
+</Column>
+<Column name="Apellido" id="1C52A124-E0A6-C906-0ADB-C535BCDC8B7B">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>CA653895-0698-985E-6EF1-34ACB0F9BDB1</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25 CHAR</dataTypeSize>
+<ownDataTypeParameters>25 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_CONDUCTORES_Apellido</notNullConstraintName>
+</Column>
+<Column name="Numero_de_telefono" id="207A10B6-6386-0090-DF91-E2BE597156B3">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>18EDE017-ED38-B42F-6FED-45936DE30AB6</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_CONDUCTORES_Numero_de_telefono</notNullConstraintName>
+</Column>
+<Column name="Correo" id="DF849153-853F-9573-0B9A-D061D09EEFAC">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>E4BDCE7A-A92C-0195-E6E3-0DFEE1EA1D7B</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Licencia_vigente" id="F82B4529-5FF2-81DE-47F7-B184B0B05D74">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>5D1E24F0-7C98-9FA7-4E72-509581955DB3</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_CONDUCTORES_Licencia_vigente</notNullConstraintName>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="22CE825A-5C45-43D8-5622-69B001048629" name="CONDUCTORES_PK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>86DEFA9C-2FCB-372F-83C8-38F2AB877BFD</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="109D178A-61CE-C125-D3A4-7834DBDBE4E3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CONDUCTORES_Licencia_CK" directorySegmentName="seg_0" id="DB22E961-38B9-0AD1-E6C8-E54751218B13">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 01:57:59 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Licencia_vigente IN (0, 1)]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

@@ -22,8 +22,11 @@
 <engineerTo>
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
-<use>0</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="Nombre" id="B10FADEC-5838-B26E-0CFB-52D649F7F589">
 <createdBy>cheng</createdBy>
@@ -32,8 +35,11 @@
 <engineerTo>
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
-<use>0</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25 CHAR</dataTypeSize>
+<ownDataTypeParameters>25 CHAR,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="Apellido" id="CA653895-0698-985E-6EF1-34ACB0F9BDB1">
 <createdBy>cheng</createdBy>
@@ -42,8 +48,11 @@
 <engineerTo>
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
-<use>0</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25 CHAR</dataTypeSize>
+<ownDataTypeParameters>25 CHAR,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="Número de teléfono" id="18EDE017-ED38-B42F-6FED-45936DE30AB6">
 <createdBy>cheng</createdBy>
@@ -52,8 +61,11 @@
 <engineerTo>
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
-<use>0</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="Correo" id="E4BDCE7A-A92C-0195-E6E3-0DFEE1EA1D7B">
 <createdBy>cheng</createdBy>
@@ -63,8 +75,11 @@
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
 <nullsAllowed>true</nullsAllowed>
-<use>0</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="Licencia vigente" id="5D1E24F0-7C98-9FA7-4E72-509581955DB3">
 <createdBy>cheng</createdBy>
@@ -73,7 +88,9 @@
 <engineerTo>
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
-<use>0</use>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>

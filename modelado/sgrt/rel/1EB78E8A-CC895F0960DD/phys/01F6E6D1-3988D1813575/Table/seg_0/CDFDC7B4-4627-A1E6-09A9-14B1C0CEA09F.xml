@@ -1,0 +1,100 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="MANTENIMIENTOS" directorySegmentName="seg_0" id="CDFDC7B4-4627-A1E6-09A9-14B1C0CEA09F">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="Fecha_de_inicio" id="02BDC82F-27AF-825A-6B3A-57701D2D4E1F">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Resolucion_del_mantenimiento" id="0B2B2360-8C93-B595-2DD9-3D0FC2D6B6E7">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Costo_del_mantenimiento" id="13775BC0-0EBA-B0A9-C97D-CC0AC087CBD6">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Razon_de_mantenimiento" id="A26ECA64-79B5-AD85-B69D-9D2F6034B298">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Tipo_de_mantenimiento" id="C2B2719F-42E3-C5E0-96B6-9A5AAB9A312D">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="BUSES_Placa_del_bus" id="D3843DB8-0BF2-822A-060D-BAE871C6C181">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Fecha_de_finalizacion" id="D7F4A44F-04E1-744C-A0B7-3CB3709BAB8D">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Mantenimiento_id" id="DDD4A054-7DAE-6516-928A-986606B665B4">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Estado_de_mantenimiento" id="F079E110-DF1A-DBFF-607A-33BAE0160C57">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="MANTENIMIENTOS_BUSES_FK" id="ECED5E45-74C1-17E4-DF81-FF5385EEF3E9">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="MANTENIMIENTOS_PK" id="CA7F092C-2ECB-4677-0267-3D5BB642D7CF">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.storage.oracle.TableCheckConstraintOracle">
+<TableCheckConstraint name="MANTENIMIENTOS_Fechas_CK" id="0B17B248-B0E5-9502-3480-F0166A102106">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:04:05 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</TableCheckConstraint>
+<TableCheckConstraint name="MANTENIMIENTOS_Tipo_CK" id="39CDB63A-89AB-685C-C561-BFB31027F0A6">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:11:40 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</TableCheckConstraint>
+<TableCheckConstraint name="MANTENIMIENTOS_Costo_CK" id="3FB22F8E-BBD5-20AA-2C0B-54B04175EAFE">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:04:05 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</TableCheckConstraint>
+<TableCheckConstraint name="MANTENIMIENTOS_Estado_CK" id="D79D30EB-9774-5D82-0D8B-3ACCDD8664AC">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:11:54 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</TableCheckConstraint>
+<TableCheckConstraint name="MANTENIMIENTOS_Estado_fechas_CK" id="D96EA2C9-EA65-6537-9460-93A018AB1366">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:34:57 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</TableCheckConstraint>
+</tableCheckConstraints>
+</TableProxyOraclev20c>

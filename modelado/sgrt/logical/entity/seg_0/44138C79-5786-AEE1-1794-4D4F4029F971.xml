@@ -22,8 +22,11 @@
 <engineerTo>
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
-<use>0</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="Nombre" id="D27240D0-AC9B-4128-B496-85A70DD9ADF8">
 <createdBy>cheng</createdBy>
@@ -32,8 +35,11 @@
 <engineerTo>
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
-<use>0</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="Precio mensual" id="EE7BBA80-D5DD-4BEA-B00F-E164917B04A0">
 <createdBy>cheng</createdBy>
@@ -42,8 +48,12 @@
 <engineerTo>
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
-<use>0</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,5,2</ownDataTypeParameters>
 </Attribute>
 <Attribute name="Estado" id="1FC1C526-6A18-B1E7-6F12-1EDE92C9E428">
 <createdBy>cheng</createdBy>
@@ -52,8 +62,11 @@
 <engineerTo>
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
-<use>0</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25 CHAR</dataTypeSize>
+<ownDataTypeParameters>25 CHAR,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">

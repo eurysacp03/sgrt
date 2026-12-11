@@ -1,0 +1,53 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="PLANES_DE_SUSCRIPCION" directorySegmentName="seg_0" id="3A32504F-2BE3-576A-19C3-CD011C809E38">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="Estado" id="15DA512F-1454-3290-873D-05D5C1C2D852">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Plan_de_suscripcion_id" id="424B2F3A-D807-ABFF-CFC9-BC7A00B818F9">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Precio_mensual" id="A97E962B-71FB-382A-1370-E8A0658546CF">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Nombre" id="B7F29F43-5CD3-2792-DBE0-E233EBAA4267">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PLANES_DE_SUSCRIPCION_PK" id="C77C3608-8450-ECE5-41DE-D0CFB62D5B2D">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.storage.oracle.TableCheckConstraintOracle">
+<TableCheckConstraint name="PLANES_DE_SUSCRIPCION_Precio_CK" id="50D091AE-4020-BE12-CD98-F7B884A6FA38">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 01:58:36 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</TableCheckConstraint>
+<TableCheckConstraint name="PLANES_DE_SUSCRIPCION_Estado_CK" id="6171AD04-FC3F-25DF-A054-F0CE2DF4690A">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:10:34 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</TableCheckConstraint>
+</tableCheckConstraints>
+</TableProxyOraclev20c>

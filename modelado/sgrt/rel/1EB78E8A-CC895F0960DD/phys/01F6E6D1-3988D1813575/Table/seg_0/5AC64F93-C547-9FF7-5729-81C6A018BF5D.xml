@@ -1,0 +1,85 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="PAGOS_DE_PASAJE" directorySegmentName="seg_0" id="5AC64F93-C547-9FF7-5729-81C6A018BF5D">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="Fecha_de_pago" id="2866C79E-05D3-C22A-57A8-F17602FCC9D1">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Cantidad_de_pasajes" id="B7DD7348-C656-0439-8433-5F086DB5967D">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="USUARIOS_Cedula_de_usuario" id="C7AF29E7-6D57-21D6-719D-84AF7A942C8B">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Metodo_de_pago" id="E32C16CC-C3E0-1C35-E527-447F0BCB881F">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Pago_de_pasaje_id" id="F6679D80-1440-052B-D4BA-2BE6B26D5CBF">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Importe_total" id="FE008D02-EA6A-C287-7D48-FC3516E5FF91">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="VIAJES_Viaje_id" id="FEB95B82-C496-F2D6-4E35-BA5D4D02F155">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="PAGOS_DE_PASAJE_USUARIOS_FK" id="F0E8394E-4874-6AD8-F919-B8601302D805">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="PAGOS_DE_PASAJE_VIAJES_FK" id="F9DBA8E1-D66A-8D65-3C2B-BDA6B8DF4177">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PAGOS_DE_PASAJE_PK" id="2F466DD7-BA36-8AB0-95CE-34D150B26B78">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.storage.oracle.TableCheckConstraintOracle">
+<TableCheckConstraint name="PAGOS_DE_PASAJE_Metodo_CK" id="4B209CC8-5328-C03D-2BCB-E9246723EDFD">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:06:49 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</TableCheckConstraint>
+<TableCheckConstraint name="PAGOS_DE_PASAJE_Importe_CK" id="565490AA-5082-B7C2-BE9F-14E386F8871E">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:06:49 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</TableCheckConstraint>
+<TableCheckConstraint name="PAGOS_DE_PASAJE_Cantidad_CK" id="C4286EB0-E654-ECF9-339F-EED9622FD0DA">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:06:49 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</TableCheckConstraint>
+</tableCheckConstraints>
+</TableProxyOraclev20c>

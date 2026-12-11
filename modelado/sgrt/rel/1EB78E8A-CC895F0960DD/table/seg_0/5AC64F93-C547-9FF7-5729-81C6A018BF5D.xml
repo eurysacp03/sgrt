@@ -1,0 +1,168 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="5AC64F93-C547-9FF7-5729-81C6A018BF5D" name="PAGOS_DE_PASAJE">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>19F2ED80-F11C-F3A4-687C-E2DF04583A78</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<ordsAlias>pago_de_pasaje</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Pago_de_pasaje_id" id="F6679D80-1440-052B-D4BA-2BE6B26D5CBF">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>09461E4A-E1FD-8B70-3FD3-0A0BF59BAFE4</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_PAGOS_DE_PASAJE_Pago_de_pasaje_id</notNullConstraintName>
+</Column>
+<Column name="Metodo_de_pago" id="E32C16CC-C3E0-1C35-E527-447F0BCB881F">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>B023AFED-A054-03CF-CABE-241242CA5F8D</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_PAGOS_DE_PASAJE_Metodo_de_pago</notNullConstraintName>
+</Column>
+<Column name="Fecha_de_pago" id="2866C79E-05D3-C22A-57A8-F17602FCC9D1">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>3BED32A1-0F9D-8102-81A2-AB0E82A14F85</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_PAGOS_DE_PASAJE_Fecha_de_pago</notNullConstraintName>
+</Column>
+<Column name="Cantidad_de_pasajes" id="B7DD7348-C656-0439-8433-5F086DB5967D">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>1C646405-18EC-EA8C-0123-FBB0FCA2059D</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_PAGOS_DE_PASAJE_Cantidad_de_pasajes</notNullConstraintName>
+</Column>
+<Column name="Importe_total" id="FE008D02-EA6A-C287-7D48-FC3516E5FF91">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>639ED939-E5A1-D75E-FA9B-DF88E789526F</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,7,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_PAGOS_DE_PASAJE_Importe_total</notNullConstraintName>
+</Column>
+<Column name="VIAJES_Viaje_id" id="FEB95B82-C496-F2D6-4E35-BA5D4D02F155">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>9A3438EC-99DA-8386-114E-03277017B785</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_PAGOS_DE_PASAJE_VIAJES_Viaje_id</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="CA2A1661-731A-E3EF-65C5-1581712EF6D0" referredColumn="5A8DF814-4844-0CEB-066D-D1C7C53C7DA4"/>
+</associations>
+</Column>
+<Column name="USUARIOS_Cedula_de_usuario" id="C7AF29E7-6D57-21D6-719D-84AF7A942C8B">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>D8167178-873E-CC7F-C33D-FFE11CF618C6</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F7BDD5DD-A63F-F4CC-D699-6688A68865BB" referredColumn="E372DEA7-3F97-295C-BF17-1A8BC5ADBE85"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2F466DD7-BA36-8AB0-95CE-34D150B26B78" name="PAGOS_DE_PASAJE_PK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>C0483950-9E91-4C19-4078-14445EB2819F</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F6679D80-1440-052B-D4BA-2BE6B26D5CBF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F0E8394E-4874-6AD8-F919-B8601302D805" name="PAGOS_DE_PASAJE_USUARIOS_FK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>3B1223F8-F2DC-EA49-86A6-D23319458F1A</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C7AF29E7-6D57-21D6-719D-84AF7A942C8B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F9DBA8E1-D66A-8D65-3C2B-BDA6B8DF4177" name="PAGOS_DE_PASAJE_VIAJES_FK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>D00F99A3-CE4F-1F27-885E-D341E3C12418</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FEB95B82-C496-F2D6-4E35-BA5D4D02F155"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="PAGOS_DE_PASAJE_Cantidad_CK" directorySegmentName="seg_0" id="C4286EB0-E654-ECF9-339F-EED9622FD0DA">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:06:49 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Cantidad_de_pasajes > 0]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="PAGOS_DE_PASAJE_Importe_CK" directorySegmentName="seg_0" id="565490AA-5082-B7C2-BE9F-14E386F8871E">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:06:49 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Importe_total > 0]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="PAGOS_DE_PASAJE_Metodo_CK" directorySegmentName="seg_0" id="4B209CC8-5328-C03D-2BCB-E9246723EDFD">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:06:49 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Metodo_de_pago IN ('Efectivo', 'QR')]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

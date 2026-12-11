@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="5B8466EF-992F-9D08-A5AE-559486E48A75" containerWithKeyObject="D9F1EFBA-36ED-F41F-90F2-511CDC4B9C11" localFKIndex="5CF3A791-EE2C-2B81-F16D-798CFAD602ED" name="PARADAS_POR_RUTA_PARADAS_FK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>C5BDFF4E-103A-D677-8764-C45A36F7BB2C</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<referredTableLongName>PARADAS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>4CB58271-9FCA-9608-E8EC-20847A0D6B28</referredTableID>
+<keyObject>134374FB-FDF8-D040-51EE-677D14425FC1</keyObject>
+<referredKeyID>134374FB-FDF8-D040-51EE-677D14425FC1</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Parada_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

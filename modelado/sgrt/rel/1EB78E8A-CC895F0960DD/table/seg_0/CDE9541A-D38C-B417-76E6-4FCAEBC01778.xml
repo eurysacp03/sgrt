@@ -1,0 +1,161 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="CDE9541A-D38C-B417-76E6-4FCAEBC01778" name="LECTURAS_OPERATIVAS">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>7A3A7132-270D-4DDC-4AB0-6AB844A5E9B8</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<ordsAlias>lectura_operativa</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Lectura_operativa_id" id="7543A649-54F9-B64F-BDA0-C149399BF8E4">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>DFEEF0CD-93B9-1233-3435-202083CE7A39</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_LECTURAS_OPERATIVAS_Lectura_operativa_id</notNullConstraintName>
+</Column>
+<Column name="Cantidad_de_pasajeros" id="E0DC5274-81AE-851A-95D2-9545729728D1">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>E9E5C01E-A265-349A-B182-FEE3934B4F40</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_LECTURAS_OPERATIVAS_Cantidad_de_pasajeros</notNullConstraintName>
+</Column>
+<Column name="Fecha_de_la_lectura" id="59936B07-114A-7DD1-1E22-A9FB4E37C73B">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>B28C6108-8684-27D4-297D-F7146AB5C302</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_LECTURAS_OPERATIVAS_Fecha_de_la_lectura</notNullConstraintName>
+</Column>
+<Column name="Longitud" id="3594857C-A3B1-DEF4-A41F-A0FF3BF60CF5">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>53AD05FB-5CF5-55E0-203A-B2293F1A97F4</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<dataTypeScale>6</dataTypeScale>
+<ownDataTypeParameters>,9,6</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_LECTURAS_OPERATIVAS_Longitud</notNullConstraintName>
+</Column>
+<Column name="Latitud" id="708EDAD7-3972-983F-A17C-2E32F0F874E8">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>67473425-E0A2-2584-6341-B95CC7E1D30D</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<dataTypeScale>6</dataTypeScale>
+<ownDataTypeParameters>,9,6</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_LECTURAS_OPERATIVAS_Latitud</notNullConstraintName>
+</Column>
+<Column name="Velocidad" id="AB1BA607-3BA1-AD1C-B2AA-B0919E9F7E9B">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>077E445C-C606-60D1-4D35-C5EAA123A1AC</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,5,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_LECTURAS_OPERATIVAS_Velocidad</notNullConstraintName>
+</Column>
+<Column name="VIAJES_Viaje_id" id="51CB5DB0-D32E-60DC-3CFA-AD4BC59AA556">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>25C82A55-E4C0-A0A2-FF6A-D324ED230C4E</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_LECTURAS_OPERATIVAS_VIAJES_Viaje_id</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="308D95B5-A13C-AB30-F66E-7FA16221453D" referredColumn="5A8DF814-4844-0CEB-066D-D1C7C53C7DA4"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="76DA2180-CC75-2244-F9D2-D1D8CC22E519" name="LECTURAS_OPERATIVAS_PK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>E5EADD54-8294-2377-E359-ED581DC8018B</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7543A649-54F9-B64F-BDA0-C149399BF8E4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6D1C26BD-FC76-5CBE-C7D1-C65016CE53A6" name="LECTURAS_OPERATIVAS_VIAJES_FK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>E63CAE0C-F3B5-15FA-C75D-82A4A586153D</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="51CB5DB0-D32E-60DC-3CFA-AD4BC59AA556"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="LECTURAS_OPERATIVAS_Pasajeros_CK" directorySegmentName="seg_0" id="5B58156C-B772-6A33-05E3-915C8E18635D">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 01:57:25 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Cantidad_de_pasajeros >= 0]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="LECTURAS_OPERATIVAS_Velocidad_CK" directorySegmentName="seg_0" id="1618719D-0CE1-BBF9-1DF5-C7ECD13BEA2B">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 01:57:25 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Velocidad >= 0]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="LECTURAS_OPERATIVAS_Latitud_CK" directorySegmentName="seg_0" id="903584F2-3B40-4D1B-AC7D-7AE4E68AD04A">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 01:57:25 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Latitud BETWEEN -90 AND 90]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="LECTURAS_OPERATIVAS_Longitud_CK" directorySegmentName="seg_0" id="DC3B84A0-0148-7E28-C1BC-007B82F4F38B">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 01:57:25 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Longitud BETWEEN -180 AND 180]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

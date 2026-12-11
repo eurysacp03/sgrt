@@ -1,0 +1,148 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="96C554DB-AF36-18AB-3C0C-0C8EB04F1A73" name="SUSCRIPCIONES">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>626E42D7-7660-271E-25A3-865ED57F67E1</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<ordsAlias>suscripcion</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Suscripcion_id" id="599EC5CE-15C4-0248-9EA5-82D4E98CFC79">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>6095CFC3-44A6-EFA6-ECEB-9EC50FE24947</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_SUSCRIPCIONES_Suscripcion_id</notNullConstraintName>
+</Column>
+<Column name="Precio_mensual_acordado" id="2CF8FBD0-64BF-53AF-EC65-92F1E9C4D2A7">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>370D1962-2744-E4D9-CF8C-F611870F9FFC</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,5,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_SUSCRIPCIONES_Precio_mensual_acordado</notNullConstraintName>
+</Column>
+<Column name="Fecha_de_inicio" id="255ABBC6-1AB0-BC3A-5D81-428D50ECBE51">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>E160A5A2-BE21-F3A8-0A70-C49A25FEBC9C</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_SUSCRIPCIONES_Fecha_de_inicio</notNullConstraintName>
+</Column>
+<Column name="Fecha_de_finalizacion" id="C4D18690-611A-E389-3719-A7F331BECD27">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>EC3C2EBC-6E6B-6987-5FBA-37EE4E72C172</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PLANES_DE_SUSCRIPCION_Plan_de_suscripcion_id" id="3377FB42-B726-BFBA-235A-58DDB3F1CCBB">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>B05DB749-A0B8-B223-E44E-2DBEEFE36A02</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_SUSCRIPCIONES_PLANES_DE_SUSCRIPCION_Plan_de_suscripcion_id</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="957339AF-5E61-51E7-F1FB-35277F23A717" referredColumn="424B2F3A-D807-ABFF-CFC9-BC7A00B818F9"/>
+</associations>
+</Column>
+<Column name="USUARIOS_Cedula_de_usuario" id="4DA78614-25E8-136D-EF2F-2F8A62738CBB">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>70353B4A-0324-CD82-AE1B-9C1B0E03F5EF</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_SUSCRIPCIONES_USUARIOS_Cedula_de_usuario</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="356CE2CE-CA62-5DF5-FF9F-F983A97C73E9" referredColumn="E372DEA7-3F97-295C-BF17-1A8BC5ADBE85"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="DD979FF9-F0AF-F53D-1504-ACA0131D717A" name="SUSCRIPCIONES_PK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>4A9BA488-0FE0-6BED-E990-A2C33582F304</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="599EC5CE-15C4-0248-9EA5-82D4E98CFC79"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A1134ED2-A3C7-8507-5C77-E5B19139F28A" name="SUSCRIPCIONES_PLANES_DE_SUSCRIPCION_FK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>3E6868D9-F055-8FFC-0E85-CD44D25C428A</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3377FB42-B726-BFBA-235A-58DDB3F1CCBB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2C87216A-B85A-F3C3-055D-93B7AA930057" name="SUSCRIPCIONES_USUARIOS_FK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>20D0A00B-DB62-3E5F-6354-767E82BE0A12</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4DA78614-25E8-136D-EF2F-2F8A62738CBB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="SUSCRIPCIONES_Precio_CK" directorySegmentName="seg_0" id="9EE9871E-4312-D419-C538-47DF0CE56950">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 01:59:23 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Precio_mensual_acordado >= 0]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="SUSCRIPCIONES_Fechas_CK" directorySegmentName="seg_0" id="B2039F39-BAB4-7672-94EF-8676C49C2327">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 01:59:23 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Fecha_de_finalizacion IS NULL OR Fecha_de_finalizacion > Fecha_de_inicio]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

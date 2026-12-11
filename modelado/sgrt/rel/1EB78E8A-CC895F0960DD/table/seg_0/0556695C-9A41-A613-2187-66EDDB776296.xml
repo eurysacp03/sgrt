@@ -1,0 +1,234 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0556695C-9A41-A613-2187-66EDDB776296" name="VIAJES">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>4EEAAF90-019C-49A8-EE5A-1CDBF2F7268E</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<ordsAlias>viaje</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Viaje_id" id="5A8DF814-4844-0CEB-066D-D1C7C53C7DA4">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>1C63567F-6E2D-5AD1-2CEF-7D887CB07CDE</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_VIAJES_Viaje_id</notNullConstraintName>
+</Column>
+<Column name="Jornada" id="4F6BBE03-478F-C41F-88BF-E711C6E80559">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>82E26BE5-AC46-F7EC-6752-8F66027C10CC</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25 CHAR</dataTypeSize>
+<ownDataTypeParameters>25 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_VIAJES_Jornada</notNullConstraintName>
+</Column>
+<Column name="Sentido" id="708C6AAD-170F-AE49-87F4-F05F7170B428">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>70335A5B-42C8-6A0D-7563-2882B57E0AF9</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_VIAJES_Sentido</notNullConstraintName>
+</Column>
+<Column name="Salida_programada" id="D6461345-EF02-638C-3F96-21C8FD200686">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>DF1D2B89-75F9-182F-F9DE-5E2C825BAF09</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_VIAJES_Salida_programada</notNullConstraintName>
+</Column>
+<Column name="Salida_real" id="B6CE7D84-0BB8-2567-C0B4-7EE4BE12C550">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>491269D5-F274-CFBC-499B-5CF0D050CDC4</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Estado_de_viaje" id="E0DABA3C-6795-A46B-D482-69A2E0C2F534">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>1F1527C8-0954-25D1-431A-6FFF04BD1A3E</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25 CHAR</dataTypeSize>
+<ownDataTypeParameters>25 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_VIAJES_Estado_de_viaje</notNullConstraintName>
+</Column>
+<Column name="Llegada_programada" id="9000B536-3914-C7CF-98E3-232F595404CA">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>03BC1F12-D4D2-8043-EF94-71490792A2CE</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_VIAJES_Llegada_programada</notNullConstraintName>
+</Column>
+<Column name="Llegada_real" id="C1C916D0-E380-4A85-141B-8AF58E59302A">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>5C8A7D1C-1D8B-BE8B-97A4-2DEA07548F56</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CONDUCTORES_Cedula_del_conductor" id="5F4AD7F7-ED6B-FB70-0222-710D8AB48DEA">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>904B2DEB-C463-91E4-E2B0-798A25600401</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_VIAJES_CONDUCTORES_Cedula_del_conductor</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="42A05384-B9CA-8D09-7F28-E65B140B5CB8" referredColumn="109D178A-61CE-C125-D3A4-7834DBDBE4E3"/>
+</associations>
+</Column>
+<Column name="BUSES_Placa_del_bus" id="4AC3BE53-EF7A-5F3B-B376-B68572C6DC87">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>0D446EEF-2C76-D65A-D372-96A8A1BA45EC</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_VIAJES_BUSES_Placa_del_bus</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="63995AAD-D54A-95E7-5DB7-BBDF6785D74E" referredColumn="78C5AD54-F9F4-B2A2-684C-584356F837AA"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="BBC84013-74CB-A9BB-5E0B-F9ED5814EC37" name="VIAJES_PK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>C3728AE1-F6A4-2BB5-D3FA-931110097209</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5A8DF814-4844-0CEB-066D-D1C7C53C7DA4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BA46D9CC-1456-7BA5-7B09-1B5D1A1352CD" name="VIAJES_BUSES_FK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>4830173A-C4A6-F9E1-59B2-27A4A2A7FAEF</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4AC3BE53-EF7A-5F3B-B376-B68572C6DC87"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B8E01340-0F1D-5759-E66C-49C58CE45205" name="VIAJES_CONDUCTORES_FK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>0E16A6DB-CA00-7896-17ED-052164A87E1C</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5F4AD7F7-ED6B-FB70-0222-710D8AB48DEA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="VIAJES_Sentido_CK" directorySegmentName="seg_0" id="4F504BFB-15CA-F0B5-D327-C211A40EA3B3">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:02:03 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Sentido IN ('Ida', 'Vuelta')]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="VIAJES_Fechas_programadas_CK" directorySegmentName="seg_0" id="0C5BFFEC-BC4B-CBF7-0098-FD7F82889171">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:02:03 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Llegada_programada > Salida_programada]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="VIAJES_Fechas_reales_CK" directorySegmentName="seg_0" id="EDEA44D3-5529-638C-C8EA-68F9CDED745E">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:02:03 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Llegada_real IS NULL OR (Salida_real IS NOT NULL AND Llegada_real > Salida_real)]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="VIAJES_Estado_CK" directorySegmentName="seg_0" id="F5AD149A-56C9-D315-7179-15AD70CB7859">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:10:57 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Estado_de_viaje IN ('Programado', 'En curso', 'Finalizado', 'Cancelado')]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="VIAJES_Jornada_CK" directorySegmentName="seg_0" id="C9B161D0-9C80-E262-B84F-7E2DDE6317E1">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:11:15 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Jornada IN ('Mañana', 'Tarde', 'Noche')]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="VIAJES_Estado_fechas_CK" directorySegmentName="seg_0" id="9583FEAE-64E2-CDDE-772C-A4B60AFBB227">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:32:54 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[(Estado_de_viaje = 'Programado'
+ AND Salida_real IS NULL
+ AND Llegada_real IS NULL)
+OR
+(Estado_de_viaje = 'En curso'
+ AND Salida_real IS NOT NULL
+ AND Llegada_real IS NULL)
+OR
+(Estado_de_viaje = 'Finalizado'
+ AND Salida_real IS NOT NULL
+ AND Llegada_real IS NOT NULL)
+OR
+(Estado_de_viaje = 'Cancelado'
+ AND Llegada_real IS NULL)]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

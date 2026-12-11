@@ -1,4 +1,4 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
 <oracle.dbtools.crest.model.design.relational.RelationalDesign>
-   <object objectType="main_view" objectID="26E5BF74-D0B2-E99B-EC65-F127E39AC5C0" name="Relational_1" visible="true"/>
+   <object objectType="main_view" objectID="26E5BF74-D0B2-E99B-EC65-F127E39AC5C0" name="SGRT_RELACIONAL" visible="true"/>
 </oracle.dbtools.crest.model.design.relational.RelationalDesign>

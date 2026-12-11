@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="42A05384-B9CA-8D09-7F28-E65B140B5CB8" containerWithKeyObject="0556695C-9A41-A613-2187-66EDDB776296" localFKIndex="B8E01340-0F1D-5759-E66C-49C58CE45205" name="VIAJES_CONDUCTORES_FK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>0E16A6DB-CA00-7896-17ED-052164A87E1C</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<referredTableLongName>CONDUCTORES</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>F19A40E8-59D3-CBAB-BA00-1BAB7F7D3D74</referredTableID>
+<keyObject>22CE825A-5C45-43D8-5622-69B001048629</keyObject>
+<referredKeyID>22CE825A-5C45-43D8-5622-69B001048629</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Cedula_del_conductor</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

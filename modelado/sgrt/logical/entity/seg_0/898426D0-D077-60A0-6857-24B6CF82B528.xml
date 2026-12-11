@@ -22,8 +22,11 @@
 <engineerTo>
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
-<use>0</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="Tipo de mantenimiento" id="63A2E445-252E-C040-E193-D0C73089010F">
 <createdBy>cheng</createdBy>
@@ -32,8 +35,11 @@
 <engineerTo>
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
-<use>0</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="Razón de mantenimiento" id="817E5971-1E56-C144-A30F-4082A7333E38">
 <createdBy>cheng</createdBy>
@@ -42,8 +48,11 @@
 <engineerTo>
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
-<use>0</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500 CHAR</dataTypeSize>
+<ownDataTypeParameters>500 CHAR,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="Estado de mantenimiento" id="31C21A4C-18B5-797D-63BB-A7D8672CBB70">
 <createdBy>cheng</createdBy>
@@ -52,8 +61,11 @@
 <engineerTo>
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
-<use>0</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="Fecha de inicio" id="F75AFA6F-E1A0-4334-86EF-BCDD43C08038">
 <createdBy>cheng</createdBy>
@@ -62,7 +74,9 @@
 <engineerTo>
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
-<use>0</use>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="Fecha de finalización" id="5430C979-3588-B0DE-A939-F0B7292CDFF1">
@@ -73,7 +87,9 @@
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
 <nullsAllowed>true</nullsAllowed>
-<use>0</use>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="Costo del mantenimiento" id="BEF70FCA-147A-0EC7-5354-1512A11EBCF6">
@@ -84,8 +100,12 @@
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
 <nullsAllowed>true</nullsAllowed>
-<use>0</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
 </Attribute>
 <Attribute name="Resolución del mantenimiento" id="CFC464C1-6D5B-1DEC-6768-F9864725904A">
 <createdBy>cheng</createdBy>
@@ -95,12 +115,15 @@
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
 <nullsAllowed>true</nullsAllowed>
-<use>0</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500 CHAR</dataTypeSize>
+<ownDataTypeParameters>500 CHAR,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Placa del bus" id="CB41DDCA-671D-9534-FB48-3C15623187F0">
+<Attribute name="Placa del bus" id="3E466AE0-AE57-860A-7E16-54253405C788">
 <createdBy>cheng</createdBy>
-<createdTime>2026-12-09 22:36:12 UTC</createdTime>
+<createdTime>2026-12-10 23:37:42 UTC</createdTime>
 <generatorID>0C4CA9A3-9FD6-1251-E2E2-4974EEA87415</generatorID>
 <ownerDesignName>sgrt</ownerDesignName>
 <engineerTo>
@@ -109,6 +132,8 @@
 <referedAttribute>0914BDFB-2A92-6B72-F069-CBFBD35A1147</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>

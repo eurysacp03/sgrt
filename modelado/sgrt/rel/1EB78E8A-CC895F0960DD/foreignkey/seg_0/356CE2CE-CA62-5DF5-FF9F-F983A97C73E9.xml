@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="356CE2CE-CA62-5DF5-FF9F-F983A97C73E9" containerWithKeyObject="96C554DB-AF36-18AB-3C0C-0C8EB04F1A73" localFKIndex="2C87216A-B85A-F3C3-055D-93B7AA930057" name="SUSCRIPCIONES_USUARIOS_FK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>20D0A00B-DB62-3E5F-6354-767E82BE0A12</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<referredTableLongName>USUARIOS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>E6B77294-C046-BD25-9A04-18538D002295</referredTableID>
+<keyObject>AD01BAD8-4E67-4E29-A72E-72166275146F</keyObject>
+<referredKeyID>AD01BAD8-4E67-4E29-A72E-72166275146F</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Cedula_de_usuario</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

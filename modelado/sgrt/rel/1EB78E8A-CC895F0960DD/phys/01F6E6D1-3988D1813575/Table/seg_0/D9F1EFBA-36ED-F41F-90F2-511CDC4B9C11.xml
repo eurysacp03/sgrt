@@ -1,0 +1,75 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="PARADAS_POR_RUTA" directorySegmentName="seg_0" id="D9F1EFBA-36ED-F41F-90F2-511CDC4B9C11">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="Orden_de_paradas" id="32B07D63-2385-3CCA-8096-C1C69049EB99">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="RUTAS_Ruta_id" id="39F64217-B79E-74A5-99CC-94821C7A17E2">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PARADAS_Parada_id" id="519DC94A-A9E2-2A56-7A0E-0A67A147C6C2">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Tiempo_aproximado_en_parada_en_minutos" id="62C56E28-FFBE-230E-ED64-6A73CEA06715">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Sentido_de_recorrido" id="ED6DA65C-DDA3-3D33-3924-7C2E63DF4E79">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="PARADAS_POR_RUTA_RUTAS_FK" id="40365B36-5811-7614-1339-3EF56F766D46">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="PARADAS_POR_RUTA_PARADAS_FK" id="5CF3A791-EE2C-2B81-F16D-798CFAD602ED">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PARADAS_POR_RUTA_PK" id="DA59FD25-07F6-02A1-FB22-6F6AE7B7E5EE">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.storage.oracle.TableCheckConstraintOracle">
+<TableCheckConstraint name="PARADAS_POR_RUTA_Sentido_CK" id="1E081ADF-4E0B-EA24-C6C6-87073B9C7F2E">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 01:56:15 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</TableCheckConstraint>
+<TableCheckConstraint name="PARADAS_POR_RUTA_Tiempo_CK" id="359C0245-9311-6659-2650-BF0A777CC0F7">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 01:56:15 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</TableCheckConstraint>
+<TableCheckConstraint name="PARADAS_POR_RUTA_Orden_CK" id="99997D1A-F55B-7C7F-569F-68E90720A9B5">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 01:56:15 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</TableCheckConstraint>
+</tableCheckConstraints>
+</TableProxyOraclev20c>

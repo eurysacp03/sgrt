@@ -24,7 +24,9 @@
 </engineerTo>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="Certificado de cupo" id="20D71709-9F2B-111C-50BE-67AA76D3D872">
 <createdBy>cheng</createdBy>
@@ -33,8 +35,11 @@
 <engineerTo>
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
-<use>0</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="Fecha compra" id="C966E76C-D41A-882C-1DD0-169E97EDAE8B">
 <createdBy>cheng</createdBy>
@@ -43,7 +48,9 @@
 <engineerTo>
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
-<use>0</use>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="Kilometraje" id="1B4F47D8-BA12-9EF0-57DC-0159BC048446">
@@ -53,8 +60,12 @@
 <engineerTo>
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
-<use>0</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<dataTypeScale>1</dataTypeScale>
+<ownDataTypeParameters>,9,1</ownDataTypeParameters>
 </Attribute>
 <Attribute name="Marca" id="654C6E58-B316-6E65-DCC8-95B01B134DC8">
 <createdBy>cheng</createdBy>
@@ -63,8 +74,11 @@
 <engineerTo>
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
-<use>0</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="Modelo" id="856F53DC-A28F-64E4-92AD-11C987F59A55">
 <createdBy>cheng</createdBy>
@@ -73,8 +87,11 @@
 <engineerTo>
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
-<use>0</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25 CHAR</dataTypeSize>
+<ownDataTypeParameters>25 CHAR,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="Capacidad" id="987BDF94-06F2-273F-3B37-87E9DF42A745">
 <createdBy>cheng</createdBy>
@@ -83,8 +100,11 @@
 <engineerTo>
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
-<use>0</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="Estado" id="0EA9D125-0156-562A-997D-00D52EF8952F">
 <createdBy>cheng</createdBy>
@@ -93,19 +113,24 @@
 <engineerTo>
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
-<use>0</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Ruta id" id="9902A0C2-0A89-7F0A-F83E-34278E1D4935">
+<Attribute name="Ruta id" id="84D66C3C-5832-1E91-13CE-802D0F13E42A">
 <createdBy>cheng</createdBy>
-<createdTime>2026-12-07 22:25:02 UTC</createdTime>
+<createdTime>2026-12-10 23:40:52 UTC</createdTime>
 <generatorID>A97D8F94-45B6-14F7-3228-AA52959DEAC2</generatorID>
 <ownerDesignName>sgrt</ownerDesignName>
 <engineerTo>
 <item key="1EB78E8A-649D-BEED-E096-CC895F0960DD" value="true"/>
 </engineerTo>
 <referedAttribute>41B0CB7A-3722-DB3F-D16E-734E206C1ACD</referedAttribute>
-<use>0</use>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>

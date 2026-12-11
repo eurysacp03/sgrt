@@ -1,0 +1,85 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="LECTURAS_OPERATIVAS" directorySegmentName="seg_0" id="CDE9541A-D38C-B417-76E6-4FCAEBC01778">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="Longitud" id="3594857C-A3B1-DEF4-A41F-A0FF3BF60CF5">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="VIAJES_Viaje_id" id="51CB5DB0-D32E-60DC-3CFA-AD4BC59AA556">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Fecha_de_la_lectura" id="59936B07-114A-7DD1-1E22-A9FB4E37C73B">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Latitud" id="708EDAD7-3972-983F-A17C-2E32F0F874E8">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Lectura_operativa_id" id="7543A649-54F9-B64F-BDA0-C149399BF8E4">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Velocidad" id="AB1BA607-3BA1-AD1C-B2AA-B0919E9F7E9B">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Cantidad_de_pasajeros" id="E0DC5274-81AE-851A-95D2-9545729728D1">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="LECTURAS_OPERATIVAS_VIAJES_FK" id="6D1C26BD-FC76-5CBE-C7D1-C65016CE53A6">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="LECTURAS_OPERATIVAS_PK" id="76DA2180-CC75-2244-F9D2-D1D8CC22E519">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:37:00 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.storage.oracle.TableCheckConstraintOracle">
+<TableCheckConstraint name="LECTURAS_OPERATIVAS_Velocidad_CK" id="1618719D-0CE1-BBF9-1DF5-C7ECD13BEA2B">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 01:57:25 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</TableCheckConstraint>
+<TableCheckConstraint name="LECTURAS_OPERATIVAS_Pasajeros_CK" id="5B58156C-B772-6A33-05E3-915C8E18635D">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 01:57:25 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</TableCheckConstraint>
+<TableCheckConstraint name="LECTURAS_OPERATIVAS_Latitud_CK" id="903584F2-3B40-4D1B-AC7D-7AE4E68AD04A">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 01:57:25 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</TableCheckConstraint>
+<TableCheckConstraint name="LECTURAS_OPERATIVAS_Longitud_CK" id="DC3B84A0-0148-7E28-C1BC-007B82F4F38B">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 01:57:25 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+</TableCheckConstraint>
+</tableCheckConstraints>
+</TableProxyOraclev20c>

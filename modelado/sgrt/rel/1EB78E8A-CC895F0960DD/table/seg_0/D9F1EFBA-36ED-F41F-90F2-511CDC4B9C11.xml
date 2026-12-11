@@ -1,0 +1,145 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D9F1EFBA-36ED-F41F-90F2-511CDC4B9C11" name="PARADAS_POR_RUTA">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>8741B1D3-264F-42D4-09BC-BE0F7E1C8CA8</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<ordsAlias>ruta_parada</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="PARADAS_Parada_id" id="519DC94A-A9E2-2A56-7A0E-0A67A147C6C2">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>C14D2C22-BF06-40A0-EA26-8D71A51F899B</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_PARADAS_POR_RUTA_PARADAS_Parada_id</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="5B8466EF-992F-9D08-A5AE-559486E48A75" referredColumn="DC16AFDC-E349-46FF-CDEF-A0A4227976C7"/>
+</associations>
+</Column>
+<Column name="Sentido_de_recorrido" id="ED6DA65C-DDA3-3D33-3924-7C2E63DF4E79">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>E60C5C15-CE9D-6405-85AC-BEC7F762E3DF</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_PARADAS_POR_RUTA_Sentido_de_recorrido</notNullConstraintName>
+</Column>
+<Column name="Orden_de_paradas" id="32B07D63-2385-3CCA-8096-C1C69049EB99">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>2F81B5E6-76C0-6327-12E3-E1C2E520A834</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_PARADAS_POR_RUTA_Orden_de_paradas</notNullConstraintName>
+</Column>
+<Column name="Tiempo_aproximado_en_parada_en_minutos" id="62C56E28-FFBE-230E-ED64-6A73CEA06715">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>BBFAD3D2-BDB4-2E6D-DF3C-7BD443416ED9</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<dataTypeScale>1</dataTypeScale>
+<ownDataTypeParameters>,4,1</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_PARADAS_POR_RUTA_Tiempo_aproximado_en_parada_en_minutos</notNullConstraintName>
+</Column>
+<Column name="RUTAS_Ruta_id" id="39F64217-B79E-74A5-99CC-94821C7A17E2">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>85D32547-8AF7-B052-7263-1C0F69269426</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_PARADAS_POR_RUTA_RUTAS_Ruta_id</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="35D47D90-3DD9-D02A-C7D3-25A153A21F90" referredColumn="F6B08F4F-2FD8-1788-33A8-B5279850308C"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="DA59FD25-07F6-02A1-FB22-6F6AE7B7E5EE" name="PARADAS_POR_RUTA_PK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>0463AFB7-8562-5336-8070-4DEC1D05E688</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="39F64217-B79E-74A5-99CC-94821C7A17E2"/>
+<colUsage columnID="ED6DA65C-DDA3-3D33-3924-7C2E63DF4E79"/>
+<colUsage columnID="32B07D63-2385-3CCA-8096-C1C69049EB99"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5CF3A791-EE2C-2B81-F16D-798CFAD602ED" name="PARADAS_POR_RUTA_PARADAS_FK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>C5BDFF4E-103A-D677-8764-C45A36F7BB2C</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="519DC94A-A9E2-2A56-7A0E-0A67A147C6C2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="40365B36-5811-7614-1339-3EF56F766D46" name="PARADAS_POR_RUTA_RUTAS_FK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>CEAA6E93-4859-99C0-E362-09D54D04291A</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="39F64217-B79E-74A5-99CC-94821C7A17E2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="PARADAS_POR_RUTA_Orden_CK" directorySegmentName="seg_0" id="99997D1A-F55B-7C7F-569F-68E90720A9B5">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 01:56:15 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Orden_de_paradas > 0]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="PARADAS_POR_RUTA_Tiempo_CK" directorySegmentName="seg_0" id="359C0245-9311-6659-2650-BF0A777CC0F7">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 01:56:15 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Tiempo_aproximado_en_parada_en_minutos >= 0]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="PARADAS_POR_RUTA_Sentido_CK" directorySegmentName="seg_0" id="1E081ADF-4E0B-EA24-C6C6-87073B9C7F2E">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 01:56:15 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Sentido_de_recorrido IN ('Ida', 'Vuelta')]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

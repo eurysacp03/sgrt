@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="39303567-615D-15F7-7FAE-D9C64F3C4BCF" containerWithKeyObject="DDBD972E-C1ED-6A14-7410-92B994F34969" localFKIndex="EC2DC350-D1B9-0834-ACFD-A33A36257972" name="PAGOS_DE_SUSCRIPCION_SUSCRIPCIONES_FK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>AA9BAC4E-7052-F8DB-2BAA-3C175233865E</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<referredTableLongName>SUSCRIPCIONES</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>96C554DB-AF36-18AB-3C0C-0C8EB04F1A73</referredTableID>
+<keyObject>DD979FF9-F0AF-F53D-1504-ACA0131D717A</keyObject>
+<referredKeyID>DD979FF9-F0AF-F53D-1504-ACA0131D717A</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Suscripcion_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

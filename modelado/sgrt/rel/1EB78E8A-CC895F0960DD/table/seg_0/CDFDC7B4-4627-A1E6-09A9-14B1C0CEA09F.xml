@@ -1,0 +1,196 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="CDFDC7B4-4627-A1E6-09A9-14B1C0CEA09F" name="MANTENIMIENTOS">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>898426D0-D077-60A0-6857-24B6CF82B528</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<ordsAlias>mantenimiento</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Mantenimiento_id" id="DDD4A054-7DAE-6516-928A-986606B665B4">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>1CEC49C1-E2C7-7C5B-43A5-C67A6B426053</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_MANTENIMIENTOS_Mantenimiento_id</notNullConstraintName>
+</Column>
+<Column name="Tipo_de_mantenimiento" id="C2B2719F-42E3-C5E0-96B6-9A5AAB9A312D">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>63A2E445-252E-C040-E193-D0C73089010F</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_MANTENIMIENTOS_Tipo_de_mantenimiento</notNullConstraintName>
+</Column>
+<Column name="Razon_de_mantenimiento" id="A26ECA64-79B5-AD85-B69D-9D2F6034B298">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>817E5971-1E56-C144-A30F-4082A7333E38</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500 CHAR</dataTypeSize>
+<ownDataTypeParameters>500 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_MANTENIMIENTOS_Razon_de_mantenimiento</notNullConstraintName>
+</Column>
+<Column name="Estado_de_mantenimiento" id="F079E110-DF1A-DBFF-607A-33BAE0160C57">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>31C21A4C-18B5-797D-63BB-A7D8672CBB70</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_MANTENIMIENTOS_Estado_de_mantenimiento</notNullConstraintName>
+</Column>
+<Column name="Fecha_de_inicio" id="02BDC82F-27AF-825A-6B3A-57701D2D4E1F">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>F75AFA6F-E1A0-4334-86EF-BCDD43C08038</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_MANTENIMIENTOS_Fecha_de_inicio</notNullConstraintName>
+</Column>
+<Column name="Fecha_de_finalizacion" id="D7F4A44F-04E1-744C-A0B7-3CB3709BAB8D">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>5430C979-3588-B0DE-A939-F0B7292CDFF1</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Costo_del_mantenimiento" id="13775BC0-0EBA-B0A9-C97D-CC0AC087CBD6">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>BEF70FCA-147A-0EC7-5354-1512A11EBCF6</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Resolucion_del_mantenimiento" id="0B2B2360-8C93-B595-2DD9-3D0FC2D6B6E7">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>CFC464C1-6D5B-1DEC-6768-F9864725904A</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500 CHAR</dataTypeSize>
+<ownDataTypeParameters>500 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="BUSES_Placa_del_bus" id="D3843DB8-0BF2-822A-060D-BAE871C6C181">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>3E466AE0-AE57-860A-7E16-54253405C788</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_MANTENIMIENTOS_BUSES_Placa_del_bus</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="CDE3306A-A313-0E61-F80C-CB3E6DF4CC2F" referredColumn="78C5AD54-F9F4-B2A2-684C-584356F837AA"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="CA7F092C-2ECB-4677-0267-3D5BB642D7CF" name="MANTENIMIENTOS_PK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>42EC1013-FE82-0281-4902-AA5DFC5EB084</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DDD4A054-7DAE-6516-928A-986606B665B4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="ECED5E45-74C1-17E4-DF81-FF5385EEF3E9" name="MANTENIMIENTOS_BUSES_FK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>0C4CA9A3-9FD6-1251-E2E2-4974EEA87415</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D3843DB8-0BF2-822A-060D-BAE871C6C181"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="MANTENIMIENTOS_Costo_CK" directorySegmentName="seg_0" id="3FB22F8E-BBD5-20AA-2C0B-54B04175EAFE">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:04:05 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Costo_del_mantenimiento >= 0]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="MANTENIMIENTOS_Fechas_CK" directorySegmentName="seg_0" id="0B17B248-B0E5-9502-3480-F0166A102106">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:04:05 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Fecha_de_finalizacion IS NULL OR Fecha_de_finalizacion >= Fecha_de_inicio]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="MANTENIMIENTOS_Tipo_CK" directorySegmentName="seg_0" id="39CDB63A-89AB-685C-C561-BFB31027F0A6">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:11:40 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Tipo_de_mantenimiento IN ('Preventivo', 'Correctivo')]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="MANTENIMIENTOS_Estado_CK" directorySegmentName="seg_0" id="D79D30EB-9774-5D82-0D8B-3ACCDD8664AC">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:11:54 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Estado_de_mantenimiento IN ('Programado', 'En proceso', 'Finalizado', 'Cancelado')]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="MANTENIMIENTOS_Estado_fechas_CK" directorySegmentName="seg_0" id="D96EA2C9-EA65-6537-9460-93A018AB1366">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:34:57 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[(Estado_de_mantenimiento IN ('Programado', 'En proceso')
+ AND Fecha_de_finalizacion IS NULL)
+OR
+(Estado_de_mantenimiento = 'Finalizado'
+ AND Fecha_de_finalizacion IS NOT NULL)
+OR
+Estado_de_mantenimiento = 'Cancelado']]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

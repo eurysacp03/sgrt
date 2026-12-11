@@ -1,0 +1,163 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="DDBD972E-C1ED-6A14-7410-92B994F34969" name="PAGOS_DE_SUSCRIPCION">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>AC5FA0C9-3DC5-1DA4-51C1-3BCF792271D0</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<ordsAlias>pago_de_suscripcion</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Pago_de_suscripcion_id" id="99DCF951-FDE3-D13D-1B84-BCBDD270D223">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>B43DABC4-E775-B892-AE8A-67B6BE9836EE</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_PAGOS_DE_SUSCRIPCION_Pago_de_suscripcion_id</notNullConstraintName>
+</Column>
+<Column name="Fecha_de_pago" id="69A477CD-11B0-D080-5360-AF280363D9F3">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>4F943747-537A-4A8D-5003-B6103C9C0ADE</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_PAGOS_DE_SUSCRIPCION_Fecha_de_pago</notNullConstraintName>
+</Column>
+<Column name="Monto_pagado" id="CCA68ED8-2BFA-4672-7686-9CC5DED84E42">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>0CDE197D-2938-05A0-C8C2-16FD7BA7C261</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,5,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_PAGOS_DE_SUSCRIPCION_Monto_pagado</notNullConstraintName>
+</Column>
+<Column name="Metodo_de_pago" id="24B4858E-9D1F-A6D0-6251-B2350A245839">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>ECF55403-A58C-39C8-CD18-8431DC79633B</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25 CHAR</dataTypeSize>
+<ownDataTypeParameters>25 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_PAGOS_DE_SUSCRIPCION_Metodo_de_pago</notNullConstraintName>
+</Column>
+<Column name="SUSCRIPCIONES_Suscripcion_id" id="9A9303CE-D803-4269-D048-BD6BBDD74B4C">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>9580B34E-7B27-F226-DA6C-4FFA3030DA7F</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_PAGOS_DE_SUSCRIPCION_SUSCRIPCIONES_Suscripcion_id</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="39303567-615D-15F7-7FAE-D9C64F3C4BCF" referredColumn="599EC5CE-15C4-0248-9EA5-82D4E98CFC79"/>
+</associations>
+</Column>
+<Column name="Inicio_del_periodo_cobrado" id="27298AA8-86AF-F9FD-A2F2-DC63581A252D">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>8E3F0C92-887F-BDED-211A-8FBFDF4DB3F2</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_PAGOS_DE_SUSCRIPCION_Inicio_del_periodo_cobrado</notNullConstraintName>
+</Column>
+<Column name="Finalizacion_del_periodo_cobrado" id="DDD92056-EAD5-ED2E-D37C-C4C3FCC1FAAA">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>03BCDB55-6624-8EB0-EAA1-50EB06F6CADD</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>NNC_PAGOS_DE_SUSCRIPCION_Finalizacion_del_periodo_cobrado</notNullConstraintName>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="DA0E41E2-BEE2-FC4D-0BED-91AA2410C438" name="PAGOS_DE_SUSCRIPCION_PK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>E6ED3B9C-9B49-8021-7631-B8B1412F1B66</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="99DCF951-FDE3-D13D-1B84-BCBDD270D223"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8FFCA43C-0264-CDF0-DFA8-1C7EFA1813D9" name="PAGOS_DE_SUSCRIPCION_Periodo_UK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:14:22 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9A9303CE-D803-4269-D048-BD6BBDD74B4C"/>
+<colUsage columnID="27298AA8-86AF-F9FD-A2F2-DC63581A252D"/>
+<colUsage columnID="DDD92056-EAD5-ED2E-D37C-C4C3FCC1FAAA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="EC2DC350-D1B9-0834-ACFD-A33A36257972" name="PAGOS_DE_SUSCRIPCION_SUSCRIPCIONES_FK">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 00:21:51 UTC</createdTime>
+<generatorID>AA9BAC4E-7052-F8DB-2BAA-3C175233865E</generatorID>
+<ownerDesignName>sgrt</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9A9303CE-D803-4269-D048-BD6BBDD74B4C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="PAGOS_DE_SUSCRIPCION_Importe_CK" directorySegmentName="seg_0" id="AE208C79-949A-DB10-5C5A-7FD7986A81AB">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:08:30 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Monto_pagado > 0]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="PAGOS_DE_SUSCRIPCION_Periodo_CK" directorySegmentName="seg_0" id="858240EA-93A4-15AB-9E8F-4544C3DC15BE">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:08:30 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Finalizacion_del_periodo_cobrado > Inicio_del_periodo_cobrado]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="PAGOS_DE_SUSCRIPCION_Metodo_CK" directorySegmentName="seg_0" id="40417D6A-EABC-D6A9-16F6-2E2ACF7F23E6">
+<createdBy>cheng</createdBy>
+<createdTime>2026-12-11 02:08:30 UTC</createdTime>
+<ownerDesignName>sgrt</ownerDesignName>
+<rule><![CDATA[Metodo_de_pago IN ('Tarjeta')]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>
