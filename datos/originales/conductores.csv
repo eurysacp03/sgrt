@@ -1,0 +1,14 @@
+﻿Cedula_del_conductor,Nombre,Apellido,Numero_de_telefono,Correo,Licencia_vigente
+SYN-C001,Ana,Pérez,TEL-SINTETICO,conductor001@example.com,1
+SYN-C002,Luis,Gómez,TEL-SINTETICO,conductor002@example.com,1
+SYN-C003,María,Rodríguez,TEL-SINTETICO,conductor003@example.com,1
+SYN-C004,Carlos,Moreno,TEL-SINTETICO,,1
+SYN-C005,Elena,Díaz,TEL-SINTETICO,conductor005@example.com,1
+SYN-C006,Jorge,Castro,TEL-SINTETICO,conductor006@example.com,1
+SYN-C007,Sofía,Ruiz,TEL-SINTETICO,conductor007@example.com,1
+SYN-C008,Andrés,Vega,TEL-SINTETICO,,1
+SYN-C009,Paula,Pérez,TEL-SINTETICO,conductor009@example.com,1
+SYN-C010,Diego,Gómez,TEL-SINTETICO,conductor010@example.com,1
+SYN-C011,Lucía,Rodríguez,TEL-SINTETICO,conductor011@example.com,1
+SYN-C012,Miguel,Moreno,TEL-SINTETICO,,1
+SYN-C013,Ana,Díaz,TEL-SINTETICO,conductor013@example.com,0

@@ -3,7 +3,7 @@ CREATE TABLE RUTAS (
     Ruta_id NUMBER(10, 0)
         CONSTRAINT RUTAS_Ruta_id_NNC NOT NULL,
 
-    Nombre VARCHAR2(25 CHAR)
+    Nombre VARCHAR2(50 CHAR)
         CONSTRAINT RUTAS_Nombre_NNC NOT NULL,
 
     Tiempo_aproximado_de_ruta_en_minutos NUMBER(4, 0)

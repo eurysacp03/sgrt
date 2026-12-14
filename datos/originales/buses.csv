@@ -1,0 +1,9 @@
+﻿Placa_del_bus,Certificado_de_cupo,Fecha_compra,Kilometraje,Marca,Modelo,Capacidad,Estado,RUTAS_Ruta_id
+SYN-B001,SYN-CUPO-001,2018-02-15 00:00:00,103750.5,Toyota,Coaster,30,Operativo,1
+SYN-B002,SYN-CUPO-002,2019-02-15 00:00:00,112501.0,Hyundai,County,30,Operativo,1
+SYN-B003,SYN-CUPO-003,2020-02-15 00:00:00,121251.5,Toyota,Coaster,33,Operativo,2
+SYN-B004,SYN-CUPO-004,2021-02-15 00:00:00,130002.0,Hyundai,County,33,Operativo,2
+SYN-B005,SYN-CUPO-005,2017-02-15 00:00:00,138752.5,Toyota,Coaster,25,Operativo,3
+SYN-B006,SYN-CUPO-006,2018-02-15 00:00:00,147503.0,Hyundai,County,25,Operativo,3
+SYN-B007,SYN-CUPO-007,2019-02-15 00:00:00,156253.5,Toyota,Coaster,30,Mantenimiento,1
+SYN-B008,SYN-CUPO-008,2020-02-15 00:00:00,165004.0,Hyundai,County,33,Inactivo,2

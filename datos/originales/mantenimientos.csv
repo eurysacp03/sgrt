@@ -1,0 +1,29 @@
+﻿Mantenimiento_id,Tipo_de_mantenimiento,Razon_de_mantenimiento,Estado_de_mantenimiento,Fecha_de_inicio,Fecha_de_finalizacion,Costo_del_mantenimiento,Resolucion_del_mantenimiento,BUSES_Placa_del_bus
+1,Preventivo,Inspección y servicio periódico,Finalizado,2026-09-06 01:00:00,2026-09-06 03:00:00,133.83,Servicio completado,SYN-B001
+2,Preventivo,Inspección y servicio periódico,Finalizado,2026-10-04 01:00:00,2026-10-04 03:00:00,188.41,Servicio completado,SYN-B001
+3,Preventivo,Inspección y servicio periódico,Finalizado,2026-11-01 01:00:00,2026-11-01 03:00:00,87.09,Servicio completado,SYN-B001
+4,Preventivo,Próximo servicio periódico,Programado,2026-12-05 01:00:00,,,,SYN-B001
+5,Preventivo,Inspección y servicio periódico,Finalizado,2026-09-06 01:00:00,2026-09-06 03:00:00,185,Servicio completado,SYN-B002
+6,Preventivo,Inspección y servicio periódico,Finalizado,2026-10-04 01:00:00,2026-10-04 03:00:00,215.19,Servicio completado,SYN-B002
+7,Preventivo,Inspección y servicio periódico,Finalizado,2026-11-01 01:00:00,2026-11-01 03:00:00,88.49,Servicio completado,SYN-B002
+8,Preventivo,Próximo servicio periódico,Programado,2026-12-05 01:00:00,,,,SYN-B002
+9,Preventivo,Inspección y servicio periódico,Finalizado,2026-09-06 01:00:00,2026-09-06 03:00:00,87.82,Servicio completado,SYN-B003
+10,Preventivo,Inspección y servicio periódico,Finalizado,2026-10-04 01:00:00,2026-10-04 03:00:00,185.52,Servicio completado,SYN-B003
+11,Preventivo,Inspección y servicio periódico,Finalizado,2026-11-01 01:00:00,2026-11-01 03:00:00,189.74,Servicio completado,SYN-B003
+12,Preventivo,Próximo servicio periódico,Programado,2026-12-05 01:00:00,,,,SYN-B003
+13,Preventivo,Inspección y servicio periódico,Finalizado,2026-09-06 01:00:00,2026-09-06 03:00:00,242.38,Servicio completado,SYN-B004
+14,Preventivo,Inspección y servicio periódico,Finalizado,2026-10-04 01:00:00,2026-10-04 03:00:00,210.29,Servicio completado,SYN-B004
+15,Preventivo,Inspección y servicio periódico,Finalizado,2026-11-01 01:00:00,2026-11-01 03:00:00,99.22,Servicio completado,SYN-B004
+16,Preventivo,Próximo servicio periódico,Programado,2026-12-05 01:00:00,,,,SYN-B004
+17,Preventivo,Inspección y servicio periódico,Finalizado,2026-09-06 01:00:00,2026-09-06 03:00:00,241.5,Servicio completado,SYN-B005
+18,Preventivo,Inspección y servicio periódico,Finalizado,2026-10-04 01:00:00,2026-10-04 03:00:00,204.07,Servicio completado,SYN-B005
+19,Preventivo,Inspección y servicio periódico,Finalizado,2026-11-01 01:00:00,2026-11-01 03:00:00,217.44,Servicio completado,SYN-B005
+20,Preventivo,Próximo servicio periódico,Programado,2026-12-05 01:00:00,,,,SYN-B005
+21,Preventivo,Inspección y servicio periódico,Finalizado,2026-09-06 01:00:00,2026-09-06 03:00:00,205.59,Servicio completado,SYN-B006
+22,Preventivo,Inspección y servicio periódico,Finalizado,2026-10-04 01:00:00,2026-10-04 03:00:00,149.95,Servicio completado,SYN-B006
+23,Preventivo,Inspección y servicio periódico,Finalizado,2026-11-01 01:00:00,2026-11-01 03:00:00,233.04,Servicio completado,SYN-B006
+24,Preventivo,Próximo servicio periódico,Programado,2026-12-05 01:00:00,,,,SYN-B006
+25,Correctivo,Reparación del sistema de frenos,Finalizado,2026-11-15 01:00:00,2026-11-15 04:00:00,460,Sistema reparado,SYN-B003
+26,Correctivo,Revisión del sistema de transmisión,En proceso,2026-11-29 08:00:00,,,,SYN-B007
+27,Correctivo,Revisión mecánica antes del retiro de servicio,Finalizado,2026-10-01 08:00:00,2026-10-02 15:00:00,780,Unidad retirada de servicio tras evaluación,SYN-B008
+28,Preventivo,Servicio reprogramado,Cancelado,2026-11-18 01:00:00,,0,,SYN-B002
